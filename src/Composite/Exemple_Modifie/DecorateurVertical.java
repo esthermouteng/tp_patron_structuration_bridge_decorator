@@ -5,7 +5,6 @@ public class DecorateurVertical extends DecorateurFenetre {
         super(fenetre);
     }
 
-    
 
     @Override
     public void dessiner() {
